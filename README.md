@@ -21,16 +21,24 @@ I work on applied AI research, developer tools, and computer vision projects. Ou
 
 I'm building a project a day and sharing it on [@kaylocksin](https://www.instagram.com/kaylocksin/).
 
-| Day | Project |
-| --- | --- |
-| 001 | [Smart Traffic Navigator](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/001-smart-traffic-navigator) |
-| 002 | [Interactive portfolio](https://keshavmarkan.com) |
-| 003 | [Ki Forge](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/003-ki-forge) |
-| 004 | [Opcode Canvas](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/004-opcode-canvas) |
-| 005 | [Descent](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/005-descent) |
-| 006 | [Holo Window](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/006-holo-window) |
-| 007 | [Primordial](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/007-primordial) |
-| 008 | [Federated Traffic Forecasting](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/008-fedtraffic) |
+| Day | Project | What it explores |
+| --- | --- | --- |
+| 001 | [Smart Traffic Navigator](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/001-smart-traffic-navigator) | Dijkstra and A* routing as traffic changes |
+| 002 | [Interactive portfolio](https://keshavmarkan.com) | React, Three.js campus, Cloudflare Workers |
+| 003 | [Ki Forge](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/003-ki-forge) | charge an energy ball with your palms (MediaPipe) |
+| 004 | [Opcode Canvas](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/004-opcode-canvas) | draw pixels with x86 assembly and Python |
+| 005 | [Descent](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/005-descent) | evolving greed vs. sharing on a falling platform |
+| 006 | [Holo Window](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/006-holo-window) | head-tracked 3D window from a webcam |
+| 007 | [Primordial](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/007-primordial) | GPU particle life that discovers its own species |
+| 008 | [Federated Traffic Forecasting](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/008-fedtraffic) | graph + recurrent networks trained with Flower |
+| 009 | [Kindred](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/009-kindred) | a digital-human companion for dementia care |
+| 010 | [Epicycle](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/010-epicycle) | Fourier circles that redraw any shape |
+| 011 | [Inkwell](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/011-inkwell) | reaction-diffusion painter that matches a photo |
+| 012 | [Regrow](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/012-regrow) | neural cellular automata that grow and heal a flower |
+| 013 | [Earmark](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/013-earmark) | audio fingerprinting that names a song from 3 s |
+| 014 | [Q-Maze](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/014-q-maze) | Q-learning vs. SARSA with a live value map |
+| 015 | [Drift](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/015-drift) | neuroevolved cars racing tracks you draw |
+| 016 | [Sketch Guess](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/016-sketch-guess) | a doodle classifier that guesses while you draw |
 
 [Browse the series](https://github.com/marrkann08-max/100-days-ai-ml)
 
