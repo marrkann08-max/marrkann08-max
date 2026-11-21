@@ -39,6 +39,12 @@ I'm building a project a day and sharing it on [@kaylocksin](https://www.instagr
 | 014 | [Q-Maze](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/014-q-maze) | Q-learning vs. SARSA with a live value map |
 | 015 | [Drift](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/015-drift) | neuroevolved cars racing tracks you draw |
 | 016 | [Sketch Guess](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/016-sketch-guess) | a doodle classifier that guesses while you draw |
+| 017 | [Bandit Lab](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/017-bandit-lab) | ε-greedy, UCB1 and Thompson sampling side by side |
+| 018 | [Ghostwriter](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/018-ghostwriter) | a Kneser–Ney language model that writes Python |
+| 019 | [Hand Duel](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/019-hand-duel) | webcam rock-paper-scissors against a pattern learner |
+| 020 | [Palette Thief](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/020-palette-thief) | k-means colour palettes in CIELAB |
+| 021 | [Murmur](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/021-murmur) | evolved flocking rules against a hawk |
+| 022 | [Hidden Ink](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/022-hidden-ink) | steganography and the attacks that find it |
 
 [Browse the series](https://github.com/marrkann08-max/100-days-ai-ml)
 
