@@ -17,9 +17,9 @@ I work on applied AI research, developer tools, and computer vision projects. Ou
 - **[Ki Forge](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/003-ki-forge)** — Charge a particle energy ball with your palms, then burst it with a fist. Built with Python, OpenCV, MediaPipe, and NumPy.
 - **[Portfolio](https://github.com/marrkann08-max/keshav-portfolio)** — React, TypeScript, and Three.js, with an explorable campus, optional hand scrolling, and a shared guestbook.
 
-## 100 Days, 100 Projects
+## 30 Days, 30 Projects
 
-I'm building a project a day and sharing it on [@kaylocksin](https://www.instagram.com/kaylocksin/).
+I'm building a project a day for 30 days and sharing it on [@kaylocksin](https://www.instagram.com/kaylocksin/). After Day 030 it becomes one ongoing project with something new built on it every day.
 
 | Day | Project | What it explores |
 | --- | --- | --- |
@@ -45,6 +45,12 @@ I'm building a project a day and sharing it on [@kaylocksin](https://www.instagr
 | 020 | [Palette Thief](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/020-palette-thief) | k-means colour palettes in CIELAB |
 | 021 | [Murmur](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/021-murmur) | evolved flocking rules against a hawk |
 | 022 | [Hidden Ink](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/022-hidden-ink) | steganography and the attacks that find it |
+| 023 | [Lenia](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/023-lenia) | continuous cellular automata with evolved creatures |
+| 024 | [Gravity Well](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/024-gravity-well) | rediscovering the three-body figure-eight orbit |
+| 025 | [Voronoi Glass](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/025-voronoi-glass) | stained glass from photos with Lloyd relaxation |
+| 026 | [Anomaly Watch](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/026-anomaly-watch) | PCA anomaly detection for a camera |
+| 027 | [Sudoku Lens](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/027-sudoku-lens) | photo to solved sudoku with OpenCV and an MLP |
+| 028 | [Tiny Diffusion](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/028-tiny-diffusion) | a from-scratch diffusion model in 2D |
 
 [Browse the series](https://github.com/marrkann08-max/100-days-ai-ml)
 
