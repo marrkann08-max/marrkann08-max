@@ -51,6 +51,8 @@ I'm building a project a day for 30 days and sharing it on [@kaylocksin](https:/
 | 026 | [Anomaly Watch](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/026-anomaly-watch) | PCA anomaly detection for a camera |
 | 027 | [Sudoku Lens](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/027-sudoku-lens) | photo to solved sudoku with OpenCV and an MLP |
 | 028 | [Tiny Diffusion](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/028-tiny-diffusion) | a from-scratch diffusion model in 2D |
+| 029 | [Four Zero](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/029-four-zero) | AlphaZero-style Connect Four from self-play |
+| 030 | [Word Atlas](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/030-word-atlas) | word2vec from scratch vs. PPMI + SVD counting |
 
 [Browse the series](https://github.com/marrkann08-max/100-days-ai-ml)
 
