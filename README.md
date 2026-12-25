@@ -6,6 +6,12 @@ I work on applied AI research, developer tools, and computer vision projects. Ou
 
 [Portfolio](https://keshavmarkan.com) · [LinkedIn](https://www.linkedin.com/in/keshav-kumar-markan-1bb0483a4) · [Devpost](https://devpost.com/marrkann08) · [Instagram](https://www.instagram.com/kaylocksin/) · [Email](mailto:marrkann08@gmail.com)
 
+## Packages
+
+| Package | What it does |
+| --- | --- |
+| [**palette-thief**](https://github.com/marrkann08-max/palette-thief) [![PyPI](https://img.shields.io/pypi/v/palette-thief)](https://pypi.org/project/palette-thief/) | Pulls an image's main colours with k-means in CIELAB, exports them as CSS, Tailwind, GIMP or SVG, and repaints other pictures in them. `pip install palette-thief` |
+
 ## Research projects
 
 - **[Federated Traffic Forecasting](https://github.com/marrkann08-max/100-days-ai-ml/tree/main/projects/008-fedtraffic)** — Can city districts train one traffic-forecasting model without sharing their sensor data? Graph and recurrent networks written from scratch in PyTorch, trained with Flower on METR-LA (207 sensors). Includes encoder benchmarks, communication trade-offs, differential privacy, and a real multi-process Flower deployment. Personalised federated learning beats every district training alone and comes within 0.5% of pooling all the data, with 95% confidence intervals over test days. [Report](https://github.com/marrkann08-max/100-days-ai-ml/blob/main/projects/008-fedtraffic/paper/report.md)
